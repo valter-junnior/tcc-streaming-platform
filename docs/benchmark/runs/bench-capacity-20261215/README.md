@@ -5,6 +5,7 @@ O experimento avaliou uma transmissão ativa por rodada. O delineamento cruzou N
 A referência sem audiência verificou a continuidade da publicação, o avanço das quatro playlists e o contador de reinícios. Nas cargas positivas, o critério adotado exigiu pelo menos 99% dos segmentos esperados entregues completos no prazo pelo gerador, publicação ativa e zero reinícios do contêiner de mídia. A cadência foi estimada no piloto e fixada por perfil. O percentual do contêiner pode exceder 100% pelo uso de múltiplos núcleos. Os tempos de primeiro quadro e buffering provêm do navegador instrumentado, e o p95 de download retrata requisições bem-sucedidas.
 
 - [Matriz sorteada](matrix.csv) e [cadências](cadences.csv).
+- [Proveniência da execução](execution-provenance.json), com a revisão de base e os hashes dos scripts efetivamente executados. O código do benchmark estava no checkout local durante a coleta e foi publicado junto aos dados.
 - [Resultados por rodada](results.csv), com versões, identificadores de imagens e recursos do Docker.
 - [Médias e desvios padrão](results-aggregated.csv) e [contrastes pareados por bloco](results-paired.csv).
 - [Síntese dos resultados](summary.md).

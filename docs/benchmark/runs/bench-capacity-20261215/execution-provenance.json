@@ -1,0 +1,12 @@
+{
+  "base_commit_recorded_during_collection": "ada2394e649ea0e6281605a3cacc19ec58c34bd6",
+  "script_sha256_at_execution": {
+    "app/benchmark/run-capacity.py": "dd19a1348f8d1565a584fb42fe72c3069fdfb4ea822395d813c2682f49779d09",
+    "app/benchmark/hls-load.mjs": "53d947fa238769235786494e8fc920f23319ebd3aafbfc1a7cd2638f463a42da",
+    "app/benchmark/hls-player.mjs": "4111bde77b9b62207e2b7d65a1800acca951a79b5cf47df431e652d3adea27dd"
+  },
+  "audited_rounds": 48,
+  "http_load_rounds_with_valid_event_audit": 36,
+  "planned_window_seconds": 300,
+  "randomization_seed": 20261215
+}
