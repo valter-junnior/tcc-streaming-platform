@@ -1,0 +1,5 @@
+server,transcoder,segment_seconds
+nginx,ffmpeg,6.08
+nginx,gstreamer,6.0
+srs,ffmpeg,6.08
+srs,gstreamer,6.0
