@@ -8,7 +8,7 @@ Execute os comandos abaixo a partir da raiz do repositório. A checagem do ambie
 
 ```bash
 python3 app/benchmark/prepare-capacity.py
-python3 app/benchmark/prepare-capacity.py --matrix --seed 20261209 --repeats 3
+python3 app/benchmark/prepare-capacity.py --matrix --seed 20261215 --repeats 3
 ```
 
 A matriz inclui **0, 300, 750 e 1.000 espectadores** nos quatro pipelines, com 48 rodadas em três blocos. Use `run-capacity.py --server nginx --transcoder ffmpeg --viewers 0` para a referência sem audiência. A live continua gerando as quatro variantes e o roteiro observa o avanço das playlists pelos arquivos locais. Leia a janela da medição e o estado dos publicadores em `scenario.json` e compare CPU e memória em `resources.ndjson`. As medições de entrega aos espectadores se aplicam aos patamares com audiência.
@@ -25,7 +25,7 @@ Depois de validar os pilotos, `run-capacity-matrix.py` calcula a cadência médi
 
 A [campanha histórica](runs/bench-full-20261118-195052/) contém 36 repetições de uma matriz fatorial com dois servidores RTMP (Nginx-RTMP e SRS), dois transcodificadores (FFmpeg e GStreamer) e três cargas (1, 10 e 50 viewers). Os dados públicos estão em [`results.csv`](runs/bench-full-20261118-195052/results.csv), [`results-aggregated.csv`](runs/bench-full-20261118-195052/results-aggregated.csv) e [`resultado.csv`](runs/bench-full-20261118-195052/resultado.csv). Os dados detalhados estão em [`requests-detail.csv`](runs/bench-full-20261118-195052/requests-detail.csv) e [`resource-samples.csv`](runs/bench-full-20261118-195052/resource-samples.csv). O [guia de reprodução](REPRODUCIBILITY.md) explica o procedimento, as métricas e as limitações.
 
-## Executar localmente
+## Reproduzir a campanha histórica
 
 ```bash
 cd app
