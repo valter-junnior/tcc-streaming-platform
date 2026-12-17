@@ -7,6 +7,7 @@ A referência sem audiência verificou a continuidade da publicação, o avanço
 - [Matriz sorteada](matrix.csv) e [cadências](cadences.csv).
 - [Proveniência da execução](execution-provenance.json), com a revisão de base e os hashes dos scripts efetivamente executados. O código do benchmark estava no checkout local durante a coleta e foi publicado junto aos dados.
 - [Resultados por rodada](results.csv), com versões, identificadores de imagens e recursos do Docker.
+- [Verificação complementar do FFmpeg](verificacao-ffmpeg/), com scripts e dados para recalcular a Tabela 12 e conferir a seção 4.6.
 - [Observações dos clientes](client-observations.csv) nas 36 rodadas com audiência. Use `runId` para cruzar os arquivos. A taxa de falhas por tratamento é a soma de `requestErrors` dividida pela soma de `requests`. As contagens incluem novas tentativas dos clientes sintéticos e excluem o navegador. `playlistTimeouts` conta consultas à playlist que excederam o tempo limite.
 - [Médias e desvios padrão](results-aggregated.csv) e [contrastes pareados por bloco](results-paired.csv).
 - [Síntese dos resultados](summary.md).
